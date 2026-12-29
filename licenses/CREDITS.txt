@@ -1,0 +1,6 @@
+Handwriting paths derived from KanjiVG, copyright © 2009–2011 Ulrich Apel.
+https://github.com/KanjiVG/kanjivg
+https://creativecommons.org/licenses/by-sa/3.0/
+Selected the 1,026 school kanji and extracted the SVG stroke paths into data/strokes.ts. The adapted stroke data remains under CC BY-SA 3.0.
+Grade assignments checked against https://ja.wikipedia.org/wiki/学年別漢字配当表
+Reading drafts generated using kuromoji.js / IPADIC and manually adjusted. See IPADIC-NOTICE.txt.
